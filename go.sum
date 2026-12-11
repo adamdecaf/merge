@@ -56,6 +56,8 @@ golang.org/x/exp v0.0.0-20261204235906-32bfc6760be1 h1:s25oNkkt71YSVRWHJSL39tZCT
 golang.org/x/exp v0.0.0-20261204235906-32bfc6760be1/go.mod h1:VuBSChp6hKKsNlZeim+zdYf6WqX/LiHrHn6IRHeBvM4=
 golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf h1:dTySm7R4Y3xsvh1JhRB0uqNeCSfpPCUuHw6BncOPYA8=
 golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf/go.mod h1:VuBSChp6hKKsNlZeim+zdYf6WqX/LiHrHn6IRHeBvM4=
+golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152 h1:LXXejFFrndIFdGFpyE3oSRhrBGM+A9g8HC3Vdw61Kq4=
+golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152/go.mod h1:yQNWZSf4gBbOR5JnOhNe004XISHw2NlzKE9YD4krasM=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 h1:yhCVgyC4o1eVCa2tZl7eS0r+SDo693bJlVdllGtEeKM=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
