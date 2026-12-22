@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/igrmk/treemap/v2 v2.0.1
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/exp v0.0.0-20261218190411-d2ce13eaf1d9
+	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
 )
 
 require (
